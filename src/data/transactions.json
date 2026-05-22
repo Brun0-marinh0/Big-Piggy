@@ -43,5 +43,500 @@
     "type": "income",
     "description": "Salário",
     "date": "2026-03-01T09:00:00"
+  },
+  {
+    "id": "6",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -89.9,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-03-02T11:20:00"
+  },
+  {
+    "id": "7",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -15.5,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-03-03T08:15:00"
+  },
+  {
+    "id": "8",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -42.0,
+    "type": "expense",
+    "description": "Ifood",
+    "date": "2026-03-03T19:45:00"
+  },
+  {
+    "id": "9",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -34.9,
+    "type": "expense",
+    "description": "PlayStation Plus",
+    "date": "2026-03-05T16:00:00"
+  },
+  {
+    "id": "10",
+    "accountId": "3",
+    "categoryId": "2",
+    "amount": -55.0,
+    "type": "expense",
+    "description": "Restaurante",
+    "date": "2026-03-06T12:30:00"
+  },
+  {
+    "id": "11",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -32.0,
+    "type": "expense",
+    "description": "99",
+    "date": "2026-03-07T23:10:00"
+  },
+  {
+    "id": "12",
+    "accountId": "2",
+    "categoryId": "1",
+    "amount": -199.0,
+    "type": "expense",
+    "description": "Steam Sale",
+    "date": "2026-03-08T20:00:00"
+  },
+  {
+    "id": "13",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -120.0,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-03-09T10:15:00"
+  },
+  {
+    "id": "14",
+    "accountId": "2",
+    "categoryId": null,
+    "amount": 250.0,
+    "type": "income",
+    "description": "Freela",
+    "date": "2026-03-10T14:00:00"
+  },
+  {
+    "id": "15",
+    "accountId": "3",
+    "categoryId": "3",
+    "amount": -18.9,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-03-11T07:50:00"
+  },
+  {
+    "id": "16",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -249.9,
+    "type": "expense",
+    "description": "EA FC 25",
+    "date": "2026-03-12T15:30:00"
+  },
+  {
+    "id": "17",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -35.0,
+    "type": "expense",
+    "description": "Pizza",
+    "date": "2026-03-13T20:00:00"
+  },
+  {
+    "id": "18",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -22.5,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-03-14T09:30:00"
+  },
+  {
+    "id": "19",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -67.8,
+    "type": "expense",
+    "description": "Açai",
+    "date": "2026-03-15T17:00:00"
+  },
+  {
+    "id": "20",
+    "accountId": "3",
+    "categoryId": "1",
+    "amount": -59.9,
+    "type": "expense",
+    "description": "Xbox Game Pass",
+    "date": "2026-03-16T14:00:00"
+  },
+  {
+    "id": "21",
+    "accountId": "2",
+    "categoryId": "3",
+    "amount": -12.0,
+    "type": "expense",
+    "description": "Uber Eats",
+    "date": "2026-03-17T18:30:00"
+  },
+  {
+    "id": "22",
+    "accountId": "1",
+    "categoryId": null,
+    "amount": 3200.0,
+    "type": "income",
+    "description": "Salário",
+    "date": "2026-04-01T09:00:00"
+  },
+  {
+    "id": "23",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -95.0,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-04-01T11:00:00"
+  },
+  {
+    "id": "24",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -28.5,
+    "type": "expense",
+    "description": "Hamburguer",
+    "date": "2026-04-02T20:15:00"
+  },
+  {
+    "id": "25",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -19.9,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-04-03T07:00:00"
+  },
+  {
+    "id": "26",
+    "accountId": "3",
+    "categoryId": "1",
+    "amount": -79.0,
+    "type": "expense",
+    "description": "Fortnite V-Bucks",
+    "date": "2026-04-04T12:00:00"
+  },
+  {
+    "id": "27",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -45.0,
+    "type": "expense",
+    "description": "Ifood",
+    "date": "2026-04-05T19:30:00"
+  },
+  {
+    "id": "28",
+    "accountId": "2",
+    "categoryId": "3",
+    "amount": -27.0,
+    "type": "expense",
+    "description": "99",
+    "date": "2026-04-06T08:45:00"
+  },
+  {
+    "id": "29",
+    "accountId": "1",
+    "categoryId": null,
+    "amount": 150.0,
+    "type": "income",
+    "description": "Freela",
+    "date": "2026-04-07T16:00:00"
+  },
+  {
+    "id": "30",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -149.9,
+    "type": "expense",
+    "description": "GTA VI",
+    "date": "2026-04-08T10:00:00"
+  },
+  {
+    "id": "31",
+    "accountId": "3",
+    "categoryId": "2",
+    "amount": -38.0,
+    "type": "expense",
+    "description": "Sushi",
+    "date": "2026-04-09T21:00:00"
+  },
+  {
+    "id": "32",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -14.5,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-04-10T06:30:00"
+  },
+  {
+    "id": "33",
+    "accountId": "2",
+    "categoryId": null,
+    "amount": 800.0,
+    "type": "income",
+    "description": "Salário",
+    "date": "2026-04-01T09:00:00"
+  },
+  {
+    "id": "34",
+    "accountId": "2",
+    "categoryId": "1",
+    "amount": -99.0,
+    "type": "expense",
+    "description": "Minecraft",
+    "date": "2026-04-11T15:00:00"
+  },
+  {
+    "id": "35",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -78.5,
+    "type": "expense",
+    "description": "Restaurante",
+    "date": "2026-04-12T13:00:00"
+  },
+  {
+    "id": "36",
+    "accountId": "3",
+    "categoryId": "3",
+    "amount": -24.0,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-04-13T22:00:00"
+  },
+  {
+    "id": "37",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -29.9,
+    "type": "expense",
+    "description": "Spotify",
+    "date": "2026-04-14T08:00:00"
+  },
+  {
+    "id": "38",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -62.0,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-04-15T10:30:00"
+  },
+  {
+    "id": "39",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -31.0,
+    "type": "expense",
+    "description": "99",
+    "date": "2026-04-16T18:00:00"
+  },
+  {
+    "id": "40",
+    "accountId": "3",
+    "categoryId": null,
+    "amount": 500.0,
+    "type": "income",
+    "description": "Dividendo",
+    "date": "2026-04-17T10:00:00"
+  },
+  {
+    "id": "41",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -110.0,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-04-18T11:15:00"
+  },
+  {
+    "id": "42",
+    "accountId": "2",
+    "categoryId": "3",
+    "amount": -16.0,
+    "type": "expense",
+    "description": "Uber Eats",
+    "date": "2026-04-19T20:30:00"
+  },
+  {
+    "id": "43",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -44.9,
+    "type": "expense",
+    "description": "Call of Duty",
+    "date": "2026-04-20T14:00:00"
+  },
+  {
+    "id": "44",
+    "accountId": "3",
+    "categoryId": "2",
+    "amount": -33.0,
+    "type": "expense",
+    "description": "Ifood",
+    "date": "2026-04-21T19:00:00"
+  },
+  {
+    "id": "45",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -21.0,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-04-22T09:00:00"
+  },
+  {
+    "id": "46",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -55.5,
+    "type": "expense",
+    "description": "Pizza",
+    "date": "2026-04-23T20:00:00"
+  },
+  {
+    "id": "47",
+    "accountId": "1",
+    "categoryId": null,
+    "amount": 200.0,
+    "type": "income",
+    "description": "Vale Refeição",
+    "date": "2026-04-05T09:00:00"
+  },
+  {
+    "id": "48",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -89.9,
+    "type": "expense",
+    "description": "Nintendo Switch Online",
+    "date": "2026-04-24T12:00:00"
+  },
+  {
+    "id": "49",
+    "accountId": "3",
+    "categoryId": "3",
+    "amount": -13.5,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-04-25T07:30:00"
+  },
+  {
+    "id": "50",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -75.0,
+    "type": "expense",
+    "description": "Restaurante",
+    "date": "2026-04-26T13:30:00"
+  },
+  {
+    "id": "51",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -28.0,
+    "type": "expense",
+    "description": "99",
+    "date": "2026-04-27T23:00:00"
+  },
+  {
+    "id": "52",
+    "accountId": "1",
+    "categoryId": "2",
+    "amount": -42.5,
+    "type": "expense",
+    "description": "Açai",
+    "date": "2026-04-28T16:45:00"
+  },
+  {
+    "id": "53",
+    "accountId": "2",
+    "categoryId": "1",
+    "amount": -39.9,
+    "type": "expense",
+    "description": "Stardew Valley",
+    "date": "2026-04-29T18:00:00"
+  },
+  {
+    "id": "54",
+    "accountId": "1",
+    "categoryId": "3",
+    "amount": -17.0,
+    "type": "expense",
+    "description": "Uber Eats",
+    "date": "2026-04-30T20:00:00"
+  },
+  {
+    "id": "55",
+    "accountId": "3",
+    "categoryId": "2",
+    "amount": -150.0,
+    "type": "expense",
+    "description": "Mercado",
+    "date": "2026-04-02T10:30:00"
+  },
+  {
+    "id": "56",
+    "accountId": "2",
+    "categoryId": null,
+    "amount": 180.0,
+    "type": "income",
+    "description": "Freela",
+    "date": "2026-04-20T15:00:00"
+  },
+  {
+    "id": "57",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -19.9,
+    "type": "expense",
+    "description": "Netflix",
+    "date": "2026-03-10T08:00:00"
+  },
+  {
+    "id": "58",
+    "accountId": "3",
+    "categoryId": "3",
+    "amount": -35.0,
+    "type": "expense",
+    "description": "Uber",
+    "date": "2026-03-18T22:30:00"
+  },
+  {
+    "id": "59",
+    "accountId": "2",
+    "categoryId": "2",
+    "amount": -48.0,
+    "type": "expense",
+    "description": "Hamburguer",
+    "date": "2026-03-25T20:00:00"
+  },
+  {
+    "id": "60",
+    "accountId": "1",
+    "categoryId": "1",
+    "amount": -69.9,
+    "type": "expense",
+    "description": "Red Dead Redemption 2",
+    "date": "2026-03-28T15:00:00"
   }
 ]
