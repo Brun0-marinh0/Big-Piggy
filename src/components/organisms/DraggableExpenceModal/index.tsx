@@ -11,7 +11,7 @@ const transactions = db.getTransactionsFull();
 
 export function DraggableExpenceModal() {
   const ref = useRef<BottomSheet>(null);
-  const snapPoints = useMemo(() => ["37%", "80%"], []);
+  const snapPoints = useMemo(() => ["32%", "80%"], []);
 
   const [selectedMonth, setSelectedMonth] = useState(new Date().getMonth() + 1);
   const [selectedYear, setSelectedYear] = useState(new Date().getFullYear());
