@@ -2,10 +2,10 @@ import accounts from "./accounts.json";
 import alerts from "./alerts.json";
 import categories from "./categories.json";
 import transactions from "./transactions.json";
-import type { Account, Alert } from "./types";
+import type { Account, Alert, Category, EnrichedTransaction, Transaction, TransactionType } from "./types";
 
 export { accounts, alerts, categories, transactions };
-export type { Account, Alert };
+export type { Account, Alert, Category, EnrichedTransaction, Transaction, TransactionType };
 
 export const db = {
   accounts,
