@@ -1,12 +1,26 @@
+import { TransactionForm } from "@/src/components/organisms/TransactionForm";
+import type { TransactionType } from "@/src/data";
+import { useState } from "react";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function Transactions() {
+  const transaction = useState({
+    id: "",
+    accountId: "",
+    categoryId: "",
+    amount: 0,
+    type: "" as TransactionType | "",
+    description: "",
+    date: "",
+  });
+
   return (
-    <View style={styles.container}>
-      <Text>
-        Em breve, aqui você poderá gerenciar suas transações financeiras.
-      </Text>
-    </View>
+    <>
+      <TransactionForm />
+      <View style={styles.container}>
+        <Text>Transactions</Text>
+      </View>
+    </>
   );
 }
 
